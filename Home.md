@@ -1,0 +1,18 @@
+Welcome to the dwv-wordpress wiki!
+
+To test the plugin, use [wp-env](https://www.npmjs.com/package/@wordpress/env) included in the package.json:
+
+```sh
+# start the environement
+yarn run wp-env start
+
+# stop the environement
+yarn run wp-env stop
+
+# clean: reset the database
+yarn run wp-env clean
+
+# destroy: destroy everything and start again
+yarn run wp-env destroy
+```
+See also their help page: [get-started-with-wp-env](https://developer.wordpress.org/block-editor/getting-started/devenv/get-started-with-wp-env/).
