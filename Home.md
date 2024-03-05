@@ -18,4 +18,7 @@ yarn run wp-env destroy
 Some refs: 
  - [get-started-with-wp-env](https://developer.wordpress.org/block-editor/getting-started/devenv/get-started-with-wp-env/)
  - [wp-env-json](https://developer.wordpress.org/block-editor/reference-guides/packages/packages-env/#wp-env-json)
+
+Dependency versions:
  - [Wordpress release notes](https://wordpress.org/news/category/releases/)
+ - [php versions](https://www.php.net/supported-versions.php) 
