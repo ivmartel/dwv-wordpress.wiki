@@ -15,6 +15,7 @@ yarn run wp-env clean
 # destroy: destroy everything and start again
 yarn run wp-env destroy
 ```
-See also their help page: [get-started-with-wp-env](https://developer.wordpress.org/block-editor/getting-started/devenv/get-started-with-wp-env/).
-
-[Wordpress release notes](https://wordpress.org/news/category/releases/)
+Some refs: 
+ - [get-started-with-wp-env](https://developer.wordpress.org/block-editor/getting-started/devenv/get-started-with-wp-env/)
+ - [wp-env-json](https://developer.wordpress.org/block-editor/reference-guides/packages/packages-env/#wp-env-json)
+ - [Wordpress release notes](https://wordpress.org/news/category/releases/)
