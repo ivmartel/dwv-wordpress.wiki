@@ -16,3 +16,5 @@ yarn run wp-env clean
 yarn run wp-env destroy
 ```
 See also their help page: [get-started-with-wp-env](https://developer.wordpress.org/block-editor/getting-started/devenv/get-started-with-wp-env/).
+
+[Wordpress release notes](https://wordpress.org/news/category/releases/)
