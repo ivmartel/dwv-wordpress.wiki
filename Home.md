@@ -1,6 +1,6 @@
 Welcome to the dwv-wordpress wiki!
 
-To test the plugin, use [wp-env](https://www.npmjs.com/package/@wordpress/env) included in the package.json (run from the root of the repo):
+To test the plugin, [wp-env](https://www.npmjs.com/package/@wordpress/env) is included in the package.json. No need for a global install, a local one is enough and then run from the root of the repo:
 
 ```sh
 # start the environement
