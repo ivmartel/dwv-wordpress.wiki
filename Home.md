@@ -17,8 +17,4 @@ yarn run wp-env destroy
 ```
 Some refs: 
  - [get-started-with-wp-env](https://developer.wordpress.org/block-editor/getting-started/devenv/get-started-with-wp-env/)
- - [wp-env-json](https://developer.wordpress.org/block-editor/reference-guides/packages/packages-env/#wp-env-json)
-
-Dependency versions:
- - [Wordpress release notes](https://wordpress.org/news/category/releases/)
- - [php versions](https://www.php.net/supported-versions.php) 
+ - [wp-env.json](https://developer.wordpress.org/block-editor/reference-guides/packages/packages-env/#wp-env-json): (on 03/2024) the doc suggests to use `"core": null` but that did not work for me, what did was to go with named versions (get them at: [wordpress release notes](https://wordpress.org/news/category/releases/), [php versions](https://www.php.net/supported-versions.php))
